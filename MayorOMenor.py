@@ -7,4 +7,4 @@ if num1 > num2:
 elif num1 < num2:
     print("El segundo número es mayor que el primer número.")
 else:
-    print("Ambos números son iguales.")
+    print("Ambos números son iguales.")    
